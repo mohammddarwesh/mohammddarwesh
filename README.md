@@ -78,17 +78,15 @@
 
 <div align="center" style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px; margin-top:20px;">
 
-  <!-- Main GitHub Stats Card -->
   <a href="https://github.com/mohammddarwesh" target="_blank" style="text-decoration:none;">
-    <div style="border-radius:15px; box-shadow:0 8px 20px rgba(0,0,0,0.15); overflow:hidden; transition: transform 0.3s; display:inline-block;">
-      <img src="https://github-stats-ten-tau.vercel.app/api?username=mohammddarwesh&show_icons=true&count_private=true&theme=radical&include_all_commits=true" width="450" style="display:block;" />
+    <div style="border-radius:15px; box-shadow:0 8px 20px rgba(0,0,0,0.15); overflow:hidden;">
+      <img src="https://github-stats-extended-pied.vercel.app/api?username=mohammddarwesh&show_icons=true&count_private=true&theme=radical&include_all_commits=true" width="450" />
     </div>
   </a>
 
-  <!-- Top Languages Card -->
   <a href="https://github.com/mohammddarwesh" target="_blank" style="text-decoration:none;">
-    <div style="border-radius:15px; box-shadow:0 8px 20px rgba(0,0,0,0.15); overflow:hidden; transition: transform 0.3s; display:inline-block;">
-      <img src="https://github-stats-ten-tau.vercel.app/api/top-langs/?username=mohammddarwesh&layout=compact&theme=radical" width="375" style="display:block;" />
+    <div style="border-radius:15px; box-shadow:0 8px 20px rgba(0,0,0,0.15); overflow:hidden;">
+      <img src="https://github-stats-extended-pied.vercel.app/api/top-langs/?username=mohammddarwesh&layout=compact&theme=radical" width="375" />
     </div>
   </a>
 
